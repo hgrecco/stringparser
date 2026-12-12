@@ -2,6 +2,7 @@
 ----------------
 
 - Migrated project to modern framework.
+- Include the test suite in source distributions (Issue #4).
 
 
 0.6 (2022-10-26)
