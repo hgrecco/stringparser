@@ -16,7 +16,7 @@ repos:
     hooks:
     - id: mdformat
       additional_dependencies:
-      - mdformat-gfm  # GitHub-flavored Markdown
+      - mdformat-gfm==0.3.7  # Compatible with mdformat 0.7
       - mdformat-black
 -   repo: https://github.com/kynan/nbstripout
     rev: 0.6.1
